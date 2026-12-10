@@ -188,6 +188,5 @@ pytest paragraphic/tests
 
 ## License
 
-Copyright (C) 2026 Kolen Cheung, under the [GNU Affero General Public License v3.0 or later](LICENSE.md). The
-viewer's files are copied into every site that uses it, so a site serving them keeps their notice and points to this
-repository for their source.
+Copyright (c) 2026 Kolen Cheung, under the [BSD 3-Clause License](LICENSE). The viewer's files are copied into every
+site that uses it; each keeps its copyright and licence line in its header.

@@ -1,6 +1,6 @@
 # paragraphic, https://github.com/ickc/paragraphic
 # Copyright (C) 2026 Kolen Cheung
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: BSD-3-Clause
 """The viewer's category colours: Tableau 20 without its greys, reordered so
 that every prefix is as spread out as it can be.
 

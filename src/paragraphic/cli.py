@@ -1,6 +1,6 @@
 # paragraphic, https://github.com/ickc/paragraphic
 # Copyright (C) 2026 Kolen Cheung
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: BSD-3-Clause
 """paragraphic build: write graph.json and the viewer into a rendered site."""
 
 from __future__ import annotations

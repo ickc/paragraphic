@@ -135,6 +135,16 @@ both themes. They are Tableau 20 without its greys, ordered by `paragraphic/pale
 the colours in use are as far apart as that many can be: each next colour is the one farthest, in OKLab, from all the
 colours before it. `python -m paragraphic.palette` prints them, and a test checks the CSS matches. Dark mode follows Quarto's `body.quarto-dark`, `[data-theme="dark"]` on the root, or the system setting.
 
+The rest is `--paragraphic-surface`, `-ink`, `-muted` and `-border`: Bootstrap's `--bs-*` colours where the page has them,
+as Quarto's do. A site with colours of its own sets them, before or after this style sheet:
+
+```css
+.paragraphic, .paragraphic-local {
+  --paragraphic-surface: var(--bg);
+  --paragraphic-ink: var(--fg);
+}
+```
+
 ## The local graph
 
 ```html
@@ -170,9 +180,10 @@ one already there),
 - The picture: the page with the pages it links, is linked from, or shares a source with (dashed) around it, in the
   same colours as the full graph. Arrows show which way a link goes, and faint lines the links between the neighbours
   themselves. Pointing at a dot names it under the picture, with how it is linked, and marks it in the lists; pointing
-  at a list entry marks its dot. An enlarge button, in the fold's heading so it works while the fold is closed, opens
-  the full viewer in a dialog, centred on the page, with a depth control (1, 2 or all links out) and a link to the
-  full graph page at `#post=<id>`, which focuses the page there too.
+  at a list entry, or reaching it by Tab, marks its dot. The picture is for the pointer: the lists are the same pages,
+  so a keyboard and a screen reader pass it by. An enlarge button, beside the fold's heading so it works while the fold
+  is closed, opens the full viewer in a dialog, centred on the page, with a depth control (1, 2 or all links out) and a
+  link to the full graph page at `#post=<id>`, which focuses the page there too.
 - **Backlinks**, **Outgoing links** and **Shares sources with**, each entry with its dot's colours.
 
 It goes first in the margin (`data-margin`, default Quarto's `#quarto-margin-sidebar`) while the margin is shown, and
